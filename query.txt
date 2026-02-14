@@ -1,0 +1,56 @@
+
+--combinig the order years
+WITH all_orders as(
+select
+	OrderId,
+	CustomerId,
+	ProductId,
+	OrderDate,
+	Quantity,
+	Revenue,
+	COGS
+FROM Orders_2023
+UNION ALL
+select
+	OrderId,
+	CustomerId,
+	ProductId,
+	OrderDate,
+	Quantity,
+	Revenue,
+	COGS
+FROM Orders_2024
+UNION ALL
+select
+	OrderId,
+	CustomerId,
+	ProductId,
+	OrderDate,
+	Quantity,
+	Revenue,
+	COGS
+FROM Orders_2025)
+
+--building the main dataset query
+select 
+	a.OrderId,
+	a.CustomerId,
+	c.Region,
+	a.ProductId,
+	a.OrderDate,
+	c.CustomerJoinDate,
+	a.Quantity,
+	a.Revenue,
+	a.COGS,
+	case when a.Revenue is null then p.price * a.quantity else  a.revenue end as CleanedRevenue,
+	a.Revenue - a.COGS as Profit,
+	p.ProductName,
+	p.ProductCategory,
+	p.Price,
+	p.Base_Cost
+	from all_orders a
+	LEFT JOIN customers c
+		ON a.CustomerID = c.CustomerID
+	LEFT JOIN products p
+		ON a.ProductID = p.ProductID
+	where a.CustomerID IS NOT NULL --droping the non customer ids 
