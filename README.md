@@ -12,7 +12,7 @@ O objetivo é transformar dados históricos em insights estratégicos que apoiem
 - Identificação de produtos com baixa margem
 
 ---
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Objetivos:
 
@@ -105,5 +105,6 @@ Essa análise permite avaliar se o crescimento está sendo sustentável e lucrat
 - SQL
 - Python
 - Power BI
+
 
 ---
