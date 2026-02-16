@@ -1,5 +1,4 @@
-# Performance de Vendas e Lucro (2023–2025)
-
+# Performance de Vendas e Lucro 
 
 Este projeto apresenta um Dashboard Analítico desenvolvido no Power BI para avaliar o desempenho de vendas e rentabilidade da empresa entre 2023 e 2025.
 
@@ -100,11 +99,12 @@ Essa análise permite avaliar se o crescimento está sendo sustentável e lucrat
 4. Expandir atuação nas regiões com melhor desempenho histórico.
 
 ---
-## Ferramentas Utilizadas
 
-- SQL
-- Python
-- Power BI
+## Aprendizado:
 
+Este projeto foi desenvolvido acompanhando a aula disponível neste vídeo: https://youtu.be/Yhx_2HT-TU0?si=z9b-z4xH6SqSxi7x.
+Ao longo do projeto, aprofundei meus conhecimentos em conceitos e técnicas importantes 
+Recomendo fortemente para quem deseja evoluir seus estudos em Data Analytics e Business Intelligence.
 
 ---
+
